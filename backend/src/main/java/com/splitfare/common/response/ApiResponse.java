@@ -41,4 +41,15 @@ public class ApiResponse<T> {
         return success;
     }
 
+    public String getMessage(){
+        return message;
+    }
+
+    public T getData(){
+        return data;
+    }
+
+    public Instant getTimestamp(){
+        return timestamp;
+    }
 }
