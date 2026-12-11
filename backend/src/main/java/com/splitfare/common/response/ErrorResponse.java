@@ -20,6 +20,7 @@ public class ErrorResponse {
     private final String error;
     private final String message;
     private final String path;
+    //for when user submits invalid form, it'll give details like "email is required"
     private final Map<String,String> validationErrors;
 
     public ErrorResponse(int status, String error, String message, String path, Map<String,String> validationErrors){
@@ -31,6 +32,27 @@ public class ErrorResponse {
         this.validationErrors = validationErrors;
     }
 
+    public Instant getTimestamp(){
+        return timestamp;
+    }
 
+    public int getStatus(){
+        return status;
+    }
 
+    public String getError(){
+        return error;
+    }
+
+    public String getMessage(){
+        return message;
+    }
+
+    public String getPath(){
+        return path;
+    }
+
+    public Map<String,String> getValidationErrors(){
+        return validationErrors;
+    }
 }
